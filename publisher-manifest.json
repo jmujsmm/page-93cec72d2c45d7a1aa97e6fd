@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "151d73bcd6adac295dedd527",
+  "owner": "jmujsmm",
+  "repo": "page-93cec72d2c45d7a1aa97e6fd",
+  "title": "NodesGo",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "93cec72d2c45d7a1aa97e6fd",
+      "a": "NodesGo",
+      "b": "机场官网线路发布页",
+      "entity": "NodesGo",
+      "brand": "NodesGo",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ead92b0aac535e92b9a92dcb482fe1639f360057c7aedf8cff5d9f32917e30ab",
+      "content": {
+        "primary_entity": "NodesGo",
+        "keyword1": "NodesGo",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，订阅导入方式略有差异。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "比较流量、设备数量与专线需求，选定套餐后按客户端指引完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐即可开始",
+          "AI_DESCRIPTION": "，围绕设备数量、流量额度与专线需求划分档位，帮助你在基础版、旗舰版与团队版之间做出选择，并依据各平台客户端文档完成订阅导入。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，适合手机或平板单人多设备使用；旗舰版每月 300GB、支持 5 台设备，并带有 IPLC 专线游戏加速优化。",
+          "AI_FAQ_ANSWER_2": "大多数代理客户端都支持导入订阅链接，例如 Clash、Shadowrocket、v2rayN 与 Surge。具体导入方式以对应客户端文档为准，不同系统操作路径有所差异。",
+          "AI_FAQ_ANSWER_3": "按年付比按月付更经济。基础版按年付为 ¥150/年，旗舰版为 ¥350/年，团队版为 ¥850/年，适合长期稳定使用的用户。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。如果同时在线设备较多，建议直接选择团队版或旗舰版。",
+          "AI_FAQ_ANSWER_5": "团队版在流量、设备数与节点规格上更高，并包含企业定制路由与专属客户经理服务。一般个人用户从基础版或旗舰版起步即可满足需求。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_QUESTION_2": "如何在不同设备上导入订阅？",
+          "AI_FAQ_QUESTION_3": "按月付和按年付哪个更划算？",
+          "AI_FAQ_QUESTION_4": "套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些用户？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度，快速匹配适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按用途选择对应流量。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，多设备同时在线按需升级。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供 IPLC 专线与高带宽节点，适合游戏加速与企业路由。",
+          "AI_FEATURE_TITLE_1": "流量额度对比",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TITLE_3": "线路与节点",
+          "AI_GUIDE_INTRO": "先明确使用场景，再选套餐，最后按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "NodesGo 提供基础版、旗舰版与团队版三档海外加速服务，覆盖不同流量、设备数量与线路需求，支持主流客户端导入订阅，方便按设备与使用周期灵活选择。",
+          "AI_HERO_SUBTITLE": "按需选档，轻松完成订阅配置",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队需求",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "支持年付，长期使用更经济",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数量与线路规格上逐级提升，可按使用强度对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "评估日常流量与设备数量，明确个人、家庭或团队使用场景。",
+          "AI_STEP_TEXT_2": "查看各套餐的流量、设备数、线路类型与付费周期，确认适配要求。",
+          "AI_STEP_TEXT_3": "按照所选用客户端文档，导入订阅链接并完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "NodesGo 海外加速套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aalaktk.cn",
+    "host": "aalaktk.cn"
+  },
+  "file_hashes": {
+    "index.html": "aad478de2cd2943997bd0ce15a8d3d9f625ad33a11c5390d7f0b5838e2c3a5cb",
+    "sitemap.xml": "d212b4500bc1655f1674235e7867bb8e1457e33321cb9f943d3b3555edb2e9e6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d127f2ecf2aae7a702098eb09d2ae8149feb2bb563f28fc8a14cc836d6370b81",
+    "robots.txt": "8570092fee8e8f7495c43f4506658e550648bd2be245b74fae1afc7b6abebf8f",
+    "f07d7bf92bc96832d4cf5df30d2385c9.txt": "43c5bb7b86fe1897d0dcdbd032700f80d03b6c77e2925fb3af3b635fba935127"
+  },
+  "revision": "cd29124580efc9051aec19c78269e86ab74e043cdfddedf935f6d3db223c7db8"
+}
